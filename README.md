@@ -1,7 +1,3 @@
-# FuseDiff
-
-This is the official implementation of the paper **"Fusion and Diffusion for Timestep-Aware UAV Shadow Removal"**.
-
 ## TODO
 
 - [x] Release shadow removal inference code.

@@ -77,3 +77,18 @@ python tools/stitch_tiles.py
 
 ## References
 Our implementation is based on [Inpaint4shadow](https://github.com/tsingqguo/inpaint4shadow.git). We would like to thank them.
+
+## Citation
+If this work aids your research, we would appreciate a kindly citation:
+```
+@ARTICLE{11840125,
+  author={Dong, Jian and He, Zhi and Liu, Shuang and Zhao, Di},
+  journal={IEEE Transactions on Geoscience and Remote Sensing}, 
+  title={Fusion and Diffusion for Timestep-Aware UAV Shadow Removal}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+  keywords={Shadow mapping;Autonomous aerial vehicles;Modeling;Lighting;Conferences;Training;Computer vision;Computers;Measurement;Noise reduction;Shadow removal;self-supervised pretraining;diffusion model;timestep-aware fusion;uncrewed aerial vehicle},
+  doi={10.1109/TGRS.2026.3761848}}
+```

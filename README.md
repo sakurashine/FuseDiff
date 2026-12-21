@@ -75,3 +75,5 @@ python shadow_removal/test.py --config 'config_UAV-SC_tiles.yml'
 python tools/stitch_tiles.py
 ```
 
+## References
+Our implementation is based on [ShadowDiffusion](https://drive.google.com/file/d/1os8pLG30hZvoEcdtni4q6OU75h37mqI0/view?usp=drive_link). We would like to thank them.
